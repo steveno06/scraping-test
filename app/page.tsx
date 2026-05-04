@@ -21,7 +21,7 @@ export default async function Home() {
 
   return (
     <div>
-      <h1>Hello World</h1>
+      
       {data?.map((listing: Listing) => (
         <div key={listing.id}>{listing.title}</div>
       ))}
